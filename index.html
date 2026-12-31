@@ -1,289 +1,641 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Emmanuele Battista - Theoretical Physics</title>
-  <style>
-    :root {
-      --primary-color: #0f4c81;
-      --secondary-color: #165b96;
-      --bg-color: #f7f9fa;
-      --card-bg: #ffffff;
-      --text-main: #2b2b2b;
-      --text-muted: #5c6b73;
-      --border-color: #e1e8ed;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg-color);
-      color: var(--text-main);
-      line-height: 1.7;
-      margin: 0;
-      padding: 40px 20px;
-    }
-
-    .container {
-      max-width: 850px;
-      margin: 0 auto;
-    }
-
-    /* Header Profile Section */
-    .profile-card {
-      background: var(--card-bg);
-      border-radius: 10px;
-      padding: 30px;
-      display: flex;
-      align-items: center;
-      gap: 25px;
-      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
-      border: 1px solid var(--border-color);
-      margin-bottom: 20px;
-    }
-
-    .profile-img {
-      width: 110px;
-      height: 110px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 3px solid var(--primary-color);
-    }
-
-    .profile-info h1 {
-      margin: 0 0 4px 0;
-      font-size: 28px;
-      color: #111;
-      letter-spacing: -0.3px;
-    }
-
-    .profile-info .title {
-      font-size: 15px;
-      color: var(--primary-color);
-      font-weight: 600;
-      margin: 0 0 6px 0;
-    }
-
-    /* Navigation Bar */
-    nav {
-      background: var(--card-bg);
-      border-radius: 8px;
-      padding: 12px 25px;
-      margin-bottom: 25px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
-      border: 1px solid var(--border-color);
-    }
-
-    nav a {
-      color: var(--text-main);
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 14px;
-      margin-right: 25px;
-      transition: color 0.2s ease;
-    }
-
-    nav a:hover {
-      color: var(--primary-color);
-    }
-
-    /* Main Content Sections */
-    section {
-      background: var(--card-bg);
-      border-radius: 10px;
-      padding: 30px;
-      margin-bottom: 25px;
-      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
-      border: 1px solid var(--border-color);
-    }
-
-    h2 {
-      font-size: 20px;
-      color: var(--primary-color);
-      margin-top: 0;
-      margin-bottom: 18px;
-      padding-bottom: 8px;
-      border-bottom: 2px solid #eef2f7;
-    }
-
-    /* Research Interests List */
-    ul.research-list {
-      list-style-type: disc;
-      padding-left: 20px;
-      margin: 0;
-    }
-
-    ul.research-list li {
-      margin-bottom: 8px;
-    }
-
-    /* Publications List */
-    .inspire-banner {
-      background-color: #eef5fc;
-      border-left: 4px solid var(--primary-color);
-      padding: 12px 16px;
-      border-radius: 4px;
-      margin-bottom: 20px;
-      font-size: 14px;
-    }
-
-    ul.pub-list {
-      list-style-type: none;
-      padding-left: 0;
-      margin: 0;
-    }
-
-    ul.pub-list li {
-      margin-bottom: 20px;
-      padding-left: 14px;
-      border-left: 3px solid var(--primary-color);
-    }
-
-    .pub-title {
-      font-weight: 700;
-      font-size: 16px;
-      color: #1a1a1a;
-      margin-bottom: 2px;
-    }
-
-    .pub-authors {
-      font-size: 14px;
-      color: var(--text-muted);
-      margin-bottom: 2px;
-    }
-
-    .pub-journal {
-      font-size: 14px;
-      font-style: italic;
-      color: #4a5568;
-      margin-bottom: 6px;
-    }
-
-    /* Badge Links */
-    .badge-link {
-      display: inline-block;
-      padding: 2px 8px;
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--primary-color);
-      background-color: #eef5fc;
-      border-radius: 4px;
-      text-decoration: none;
-      margin-right: 6px;
-      transition: all 0.2s ease;
-    }
-
-    .badge-link:hover {
-      background-color: var(--primary-color);
-      color: #ffffff;
-      text-decoration: none;
-    }
-
-    a {
-      color: var(--primary-color);
-      text-decoration: underline;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .orcid-icon {
-      width: 1em;
-      vertical-align: middle;
-      margin-right: 4px;
-    }
-
-    footer {
-      text-align: center;
-      font-size: 12px;
-      color: var(--text-muted);
-      margin-top: 30px;
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Emmanuele Battista | Theoretical Physicist</title>
+  <meta name="description" content="Research, publications, talks and academic CV of Emmanuele Battista, a theoretical physicist at INFN Frascati working on gravitational waves, black holes and quantum gravity.">
+  <meta name="theme-color" content="#08182b">
+  <link rel="canonical" href="https://emmanuelebattista.github.io/">
+  <meta property="og:url" content="https://emmanuelebattista.github.io/">
+  <meta property="og:title" content="Emmanuele Battista | Theoretical Physicist">
+  <meta property="og:type" content="profile">
+  <meta property="og:description" content="Classical and quantum gravity at INFN Frascati. Research, publications, academic CV and talks.">
+  <meta property="og:image" content="https://emmanuelebattista.github.io/mypic.webp">
+  <meta property="og:image:alt" content="Emmanuele Battista giving a lecture">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <link rel="preload" href="Lora_400Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Emmanuele Battista",
+    "url": "https://emmanuelebattista.github.io/",
+    "image": "https://emmanuelebattista.github.io/mypic.webp",
+    "jobTitle": "Senior Research Fellow",
+    "affiliation": {"@type": "Organization", "name": "INFN, Laboratori Nazionali di Frascati"},
+    "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Naples Federico II"},
+    "knowsAbout": ["Gravitational waves", "Black holes", "Metric-affine gravity", "Quantum gravity"],
+    "sameAs": ["https://orcid.org/0000-0001-5361-7109","https://inspirehep.net/authors/1317817","https://www.linkedin.com/in/emmanuele-battista-31883b63/","https://scholar.google.com/citations?user=7DfRdr0AAAAJ"]
+  }
+  </script>
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="doc" viewBox="0 0 24 24"><path d="M6 2h8l5 5v15H5V2zm8 0v6h5M9 12h6m-6 4h6"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6"/></symbol>
+    <symbol id="books" viewBox="0 0 24 24"><path d="M2 4h3q5 0 7 2 2-2 7-2h3v15h-4q-4 0-6 2-2-2-6-2H2zM12 6v15"/></symbol>
+    <symbol id="inspire" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="11" ry="4.3" transform="rotate(-30 12 12)"/><ellipse cx="12" cy="12" rx="11" ry="4.3" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="4.3" ry="11"/><circle cx="12" cy="12" r="1" fill="currentColor"/></symbol>
+    <symbol id="archive" viewBox="0 0 24 24"><path stroke-width="2.1" d="M4 3l15 18M4 21 20 3M5 4c-3-4-4 2-1 5l11 12"/></symbol>
+    <symbol id="orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11.5" fill="currentColor" stroke="none"/><path d="M7.3 10v7m4-10v10h2a5 5 0 0 0 0-10h-2Z" stroke="#092039" stroke-linecap="butt" stroke-width="1.6"/><circle cx="7.3" cy="7" r=".55" stroke="#092039"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill-rule="evenodd" fill="currentColor" stroke="none" d="M3 1h18q2 0 2 2v18q0 2-2 2H3q-2 0-2-2V3q0-2 2-2zm1.5 8.5v10h3.2v-10zm1.6-5.2a1.86 1.86 0 1 0 0 3.72 1.86 1.86 0 1 0 0-3.72zm4 5.2v10h3.2v-5.3c0-2.9 3.6-3.3 3.6 0v5.3H20v-6c0-5.2-5.2-5-6.7-2.7V9.5Z"/></symbol>
+  </svg>
 
-  <div class="container">
-
-    <!-- Profile Header -->
-    <div class="profile-card">
-      <img src="mypic.jpg" alt="Emmanuele Battista" class="profile-img">
-      <div class="profile-info">
-        <h1>Emmanuele Battista</h1>
-        <div class="title">Researcher in Theoretical Physics</div>
-      </div>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="#About" aria-label="Emmanuele Battista, home"><img src="mark.svg" width="74" height="60" alt=""></a>
+      <button id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open navigation" hidden><span></span><span></span></button>
+      <nav id="nav" aria-label="Main">
+        <a href="#About" aria-current="location">About</a>
+        <a href="#Research">Research</a>
+        <a href="#Publications">Publications</a>
+        <a href="#Talks">Talks</a>
+        <a href="#Contacts">Contact</a>
+      </nav>
+      <a class="cv-link" href="CV_Battista.pdf" type="application/pdf" aria-label="View academic CV (PDF)"><svg class="icon" aria-hidden="true"><use href="#doc"/></svg><span>View CV</span></a>
     </div>
+  </header>
 
-    <!-- Navigation Bar -->
-    <nav>
-      <a href="#About">About</a>
-      <a href="#Research">Research</a>
-      <a href="#Publications">Publications</a>
-      <a href="#Contacts">Contacts</a>
-    </nav>
-
-    <!-- About Section -->
-    <section id="About">
-      <h2>About</h2>
-      <p>Welcome to my personal webpage. I am a theoretical physicist and I work in the field of classical and quantum gravity. At the moment, I am also working to improve this page!</p>
-    </section>
-
-    <!-- Research Section -->
-    <section id="Research">
-      <h2>Research interests</h2>
-      <ul class="research-list">
-        <li>General Relativity; Einstein-Cartan Theory; Metric-Affine Gravity</li>
-        <li>Gravitational Waves</li>
-        <li>Low-Energy Quantum Gravity</li>
-      </ul>
-    </section>
-
-    <!-- Publications Section -->
-    <section id="Publications">
-      <h2>Selected Publications</h2>
-
-      <div class="inspire-banner">
-        For a complete list of publications, citations, and preprints, please visit my 
-        <a href="https://inspirehep.net/authors/1317817?ui-citation-summary=true" target="_blank"><b>INSPIRE Profile</b></a>.
-      </div>
-
-      <ul class="pub-list">
-        <li>
-          <div class="pub-title">Rotating Weyssenhoff fluids in linearized Einstein-Cartan theory</div>
-          <div class="pub-authors"><b>E. Battista</b>, S. Capozziello, F. Giovinetti</div>
-          <div class="pub-journal">Phys. Rev. D 114 (2026) 8, 084044</div>
-          <div class="pub-links">
-            <a href="https://arxiv.org/abs/2609.30545" target="_blank" class="badge-link">arXiv</a>
-            <a href="https://inspirehep.net/literature/3207953" target="_blank" class="badge-link">INSPIRE</a>
+  <main id="main">
+    <section class="intro" id="About" aria-labelledby="name">
+      <div class="wrap hero">
+        <div class="identity">
+          <div class="eyebrow">Theoretical physicist</div>
+          <h1 id="name">Emmanuele<br>Battista</h1>
+          <p>I’m a Senior Research Fellow at <strong>INFN Frascati</strong>. I study gravitational waves, black holes and the geometry of spacetime in classical and quantum theories of gravity.</p>
+          <div class="social" aria-label="Academic and professional profiles">
+            <a href="https://inspirehep.net/authors/1317817?ui-citation-summary=true" rel="me"><svg class="icon" aria-hidden="true"><use href="#inspire"/></svg>INSPIRE</a>
+            <a href="https://arxiv.org/search/?searchtype=author&amp;query=Battista%2C+Emmanuele"><svg class="icon" aria-hidden="true"><use href="#archive"/></svg>arXiv</a>
+            <a href="https://orcid.org/0000-0001-5361-7109" rel="me"><svg class="icon" aria-hidden="true"><use href="#orcid"/></svg>ORCID</a>
+            <a href="https://www.linkedin.com/in/emmanuele-battista-31883b63/" rel="me"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn</a>
           </div>
-        </li>
-      </ul>
+        </div>
+        <div class="portrait">
+          <div class="crop"><img src="mypic.webp" alt="Emmanuele Battista presenting a physics lecture" width="1600" height="1200" fetchpriority="high"></div>
+          <svg class="orbits" aria-hidden="true" viewBox="0 0 500 500">
+            <defs><linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#adefff"/><stop offset="1" stop-color="#478bc3"/></linearGradient></defs>
+            <circle cx="250" cy="250" r="229" stroke="url(#orb)" opacity=".6"/>
+            <circle cx="250" cy="250" r="246" stroke="#9cdaf6" opacity=".27" stroke-dasharray="2 6"/>
+            <g transform="rotate(-32 250 250)">
+              <path d="M58 141C-100 177-103 308 58 356M442 141C603 177 603 308 442 356" stroke="url(#orb)" opacity=".7"/>
+              <circle cx="-24" cy="188" r="4.8" fill="#bff8ff"/>
+              <circle cx="513" cy="323" r="3.9" fill="#bff8ff"/>
+            </g>
+            <circle cx="364.5" cy="51.7" r="4.2" fill="#98edff"/>
+            <circle cx="135.5" cy="448.3" r="3" fill="#98edff"/>
+          </svg>
+        </div>
+      </div>
     </section>
 
-    <!-- Contacts Section -->
-    <section id="Contacts">
-      <h2>Contacts</h2>
-      <p><b>Email:</b><br>
-        <a href="mailto:emmanuele.battista@lnf.infn.it">emmanuele.battista@lnf.infn.it</a>, 
-        <a href="mailto:emmanuele.battista@unina.it">emmanuele.battista@unina.it</a>, 
-        <a href="mailto:emmanuelebattista@gmail.com">emmanuelebattista@gmail.com</a>
-      </p>
-      <p><b>Profiles:</b><br>
-        <a href="https://inspirehep.net/authors/1317817?ui-citation-summary=true" target="_blank">INSPIRE-HEP</a> | 
-        <a id="cy-effective-orcid-url" href="https://orcid.org/0000-0001-5361-7109" target="_blank" rel="me noopener noreferrer">
-          <img src="https://orcid.org/sites/default/files/images/orcid_16x16.png" class="orcid-icon" alt="ORCID iD icon"/>
-          ORCID
-        </a>
-      </p>
+    <section class="block wrap" id="Research" aria-labelledby="research-heading">
+      <h2 class="section-title" id="research-heading">Research interests</h2>
+      <div class="areas">
+        <article>
+          <div class="art binary" aria-hidden="true"></div>
+          <h3>Gravitational waves</h3>
+          <p>In Einstein–Cartan theory, I calculate how the intrinsic spin of matter affects binary motion and gravitational radiation. My work on metric-affine gravity asks whether the internal properties of a body can influence its free fall.</p>
+          <a class="related" href="#Publications" data-filter="waves"><svg class="icon" aria-hidden="true"><use href="#books"/></svg>Related papers</a>
+        </article>
+        <article>
+          <div class="art shadow" aria-hidden="true"></div>
+          <h3>Black holes &amp; spacetime</h3>
+          <p>How does the geometry near a black hole shape its shadow? I trace the paths of light and study how matter falls towards the horizon. I also investigate which conditions allow a spacetime to remain free of singularities.</p>
+          <a class="related" href="#Publications" data-filter="compact"><svg class="icon" aria-hidden="true"><use href="#books"/></svg>Related papers</a>
+        </article>
+        <article>
+          <div class="art quantum" aria-hidden="true"></div>
+          <h3>Quantum gravity</h3>
+          <p>I use effective field theory to calculate quantum corrections to gravity, from the Earth–Moon system to black holes. In matrix models, I investigate how spacetime emerges and how fermions propagate through it.</p>
+          <a class="related" href="#Publications" data-filter="quantum"><svg class="icon" aria-hidden="true"><use href="#books"/></svg>Related papers</a>
+        </article>
+      </div>
     </section>
 
-    <footer>
-      © Emmanuele Battista
-    </footer>
+    <section id="Publications" class="tint" aria-labelledby="pub-heading">
+      <div class="wrap block">
+        <h2 class="section-title" id="pub-heading">Publications</h2>
+        <div class="library">
+          <div class="switch" hidden>
+            <button type="button" id="selected" aria-pressed="true">Selected</button>
+            <button type="button" id="all" aria-pressed="false">All papers</button>
+          </div>
+          <div class="filters" hidden>
+            <label class="find"><span class="sr">Search publications</span><svg class="icon" aria-hidden="true"><use href="#search"/></svg>
+              <input type="search" id="query" placeholder="Title, author, year or DOI" autocomplete="off">
+            </label>
+            <label class="topics"><span class="sr">Filter by research topic</span>
+              <select id="topic">
+                <option value="">All topics</option>
+                <option value="waves">Waves &amp; extended gravity</option>
+                <option value="compact">Black holes &amp; compact objects</option>
+                <option value="quantum">Quantum gravity</option>
+                <option value="geometry">Geometry &amp; cosmology</option>
+                <option value="orbits">Celestial mechanics</option>
+              </select>
+            </label>
+          </div>
+        </div>
+        <div class="summary" hidden><span role="status" id="results"></span><button type="button" id="reset">Clear filters</button></div>
+        <ol class="papers">
+          <!-- Journal articles, newest first. Copy one li to add a new article. -->
+          <li data-topics="waves compact" data-selected>
+            <time>2026</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/dtx5-91gz">Kaluza-Klein-inspired framework with an environment-dependent vector graviton mass</a></h3>
+              <p>A. Yasser, N. Inan, K. Jusufi, <b>E. Battista</b>, S. Bahamonde, A. Y. Ellithi, and M. Abolmahassen</p>
+              <p class="journal">Physical Review D · Accepted</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2612.08170">arXiv</a><a href="https://doi.org/10.1103/dtx5-91gz">DOI</a></div>
+          </li>
+          <li data-topics="compact geometry">
+            <time>2026</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/ztky-t131">Families of regular spacetimes and energy conditions</a></h3>
+              <p>Z.-L. Wang and <b>E. Battista</b></p>
+              <p class="journal">Physical Review D 114, 104006</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2605.03428">arXiv</a><a href="https://doi.org/10.1103/ztky-t131">DOI</a><a href="https://inspirehep.net/literature/3152046">INSPIRE</a></div>
+          </li>
+          <li data-topics="waves" data-selected>
+            <time>2026</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/7vn8-nqh4">Rotating Weyssenhoff fluids in linearized Einstein-Cartan theory</a></h3>
+              <p><b>E. Battista</b>, S. Capozziello, and F. Giovinetti</p>
+              <p class="journal">Physical Review D 114, 084044</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2609.30545">arXiv</a><a href="https://doi.org/10.1103/7vn8-nqh4">DOI</a><a href="https://inspirehep.net/literature/3207953">INSPIRE</a></div>
+          </li>
+          <li data-topics="compact geometry">
+            <time>2026</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1088/1475-7516/2026/07/106">Energy conditions in static, spherically symmetric spacetimes and effective geometries</a></h3>
+              <p>Z.-L. Wang and <b>E. Battista</b></p>
+              <p class="journal">JCAP 07, 106</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2604.16545">arXiv</a><a href="https://doi.org/10.1088/1475-7516/2026/07/106">DOI</a></div>
+          </li>
+          <li data-topics="waves geometry" data-selected>
+            <time>2026</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/7qp5-9kzk">Equivalence principle violation in metric-affine gravity and finite-temperature effects</a></h3>
+              <p><b>E. Battista</b>, R. Campagnola, S. Capozziello, and G. Fiorillo</p>
+              <p class="journal">Physical Review D 114, 024009</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2606.02329">arXiv</a><a href="https://doi.org/10.1103/7qp5-9kzk">DOI</a><a href="https://inspirehep.net/literature/3164347">INSPIRE</a></div>
+          </li>
+          <li data-topics="compact" data-selected>
+            <time>2026</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/zf2w-7fqn">Shadow signatures and energy accumulation in Lorentzian-Euclidean black holes</a></h3>
+              <p><b>E. Battista</b>, S. Capozziello, and C.-Y. Chen</p>
+              <p class="journal">Physical Review D 113, 104039</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2601.10806">arXiv</a><a href="https://doi.org/10.1103/zf2w-7fqn">DOI</a></div>
+          </li>
+          <li data-topics="quantum geometry">
+            <time>2026</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1140/epjc/s10052-026-15509-2">Minisuperspace cosmology in extended geometric trinity of gravity</a></h3>
+              <p><b>E. Battista</b>, S. Capozziello, and S. Pastore</p>
+              <p class="journal">European Physical Journal C 86, 298</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2603.00596">arXiv</a><a href="https://doi.org/10.1140/epjc/s10052-026-15509-2">DOI</a></div>
+          </li>
+          <li data-topics="compact geometry">
+            <time>2025</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/ybjp-8w2w">Null geodesics, causal structure, and matter accretion in Lorentzian-Euclidean black holes</a></h3>
+              <p>S. Capozziello, <b>E. Battista</b>, and S. De Bianchi</p>
+              <p class="journal">Physical Review D 112, 044009</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2507.08431">arXiv</a><a href="https://doi.org/10.1103/ybjp-8w2w">DOI</a></div>
+          </li>
+          <li data-topics="compact geometry">
+            <time>2025</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1007/s10701-025-00848-z">Atemporality from Conservation Laws of Physics in Lorentzian-Euclidean Black Holes</a></h3>
+              <p>S. De Bianchi, S. Capozziello, and <b>E. Battista</b></p>
+              <p class="journal">Foundations of Physics 55, 36</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2504.17570">arXiv</a><a href="https://doi.org/10.1007/s10701-025-00848-z">DOI</a></div>
+          </li>
+          <li data-topics="quantum">
+            <time>2025</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1088/1475-7516/2025/05/089">Signatures of modified gravity from the gravitational Aharonov-Bohm effect</a></h3>
+              <p>K. Jusufi, A. Yasser, <b>E. Battista</b>, and N. Inan</p>
+              <p class="journal">JCAP 05, 089</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2502.07613">arXiv</a><a href="https://doi.org/10.1088/1475-7516/2025/05/089">DOI</a></div>
+          </li>
+          <li data-topics="compact quantum">
+            <time>2025</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1140/epjc/s10052-025-13833-7">Dynamical features and shadows of quantum Schwarzschild black hole in effective field theories of gravity</a></h3>
+              <p>Z. L. Wang and <b>E. Battista</b></p>
+              <p class="journal">European Physical Journal C 85, 304</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2501.14516">arXiv</a><a href="https://doi.org/10.1140/epjc/s10052-025-13833-7">DOI</a></div>
+          </li>
+          <li data-topics="geometry">
+            <time>2025</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1140/epjc/s10052-025-13957-w">Complex degenerate metrics in general relativity: a covariant extension of the Moore-Penrose algorithm</a></h3>
+              <p>A. Garnier and <b>E. Battista</b></p>
+              <p class="journal">European Physical Journal C 85, 284</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2502.10053">arXiv</a><a href="https://doi.org/10.1140/epjc/s10052-025-13957-w">DOI</a></div>
+          </li>
+          <li data-topics="compact quantum">
+            <time>2024</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1140/epjc/s10052-024-13656-y">Generalized uncertainty principle corrections in Rastall-Rainbow Casimir wormholes</a></h3>
+              <p><b>E. Battista</b>, S. Capozziello, and Abdelghani Errehymy</p>
+              <p class="journal">European Physical Journal C 84, 1314</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2409.09750">arXiv</a><a href="https://doi.org/10.1140/epjc/s10052-024-13656-y">DOI</a></div>
+          </li>
+          <li data-topics="compact geometry">
+            <time>2024</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.109.104060">Avoiding singularities in Lorentzian-Euclidean black holes: The role of atemporality</a></h3>
+              <p>S. Capozziello, S. De Bianchi, and <b>E. Battista</b></p>
+              <p class="journal">Physical Review D 109, 104060</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2404.17267">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.109.104060">DOI</a></div>
+          </li>
+          <li data-topics="waves orbits">
+            <time>2024</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1140/epjc/s10052-024-12476-4">Radiative losses and radiation-reaction effects at the first post-Newtonian order in Einstein-Cartan theory</a></h3>
+              <p>V. De Falco, <b>E. Battista</b>, D. Usseglio, and S. Capozziello</p>
+              <p class="journal">European Physical Journal C 84, 137</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2401.13374">arXiv</a><a href="https://doi.org/10.1140/epjc/s10052-024-12476-4">DOI</a></div>
+          </li>
+          <li data-topics="quantum geometry" data-selected>
+            <time>2024</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1007/JHEP01(2024)125">One-loop effective action of the IKKT model for cosmological backgrounds</a></h3>
+              <p><b>E. Battista</b> and H. Steinacker</p>
+              <p class="journal">JHEP 01, 125</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2310.11126">arXiv</a><a href="https://doi.org/10.1007/JHEP01(2024)125">DOI</a></div>
+          </li>
+          <li data-topics="compact quantum">
+            <time>2024</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.109.026004">Quantum Schwarzschild geometry in effective-field-theory models of gravity</a></h3>
+              <p><b>E. Battista</b></p>
+              <p class="journal">Physical Review D 109, 026004</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2312.00450">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.109.026004">DOI</a></div>
+          </li>
+          <li data-topics="waves orbits">
+            <time>2023</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.108.064032">Analytical results for binary dynamics at the first post-Newtonian order in Einstein-Cartan theory with the Weyssenhoff fluid</a></h3>
+              <p>V. De Falco and <b>E. Battista</b></p>
+              <p class="journal">Physical Review D 108, 064032</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2309.00319">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.108.064032">DOI</a></div>
+          </li>
+          <li data-topics="quantum geometry">
+            <time>2023</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.107.046021">Fermions on curved backgrounds of matrix models</a></h3>
+              <p><b>E. Battista</b> and H. C. Steinacker</p>
+              <p class="journal">Physical Review D 107, 046021</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2212.08611">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.107.046021">DOI</a></div>
+          </li>
+          <li data-topics="waves orbits">
+            <time>2023</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1140/epjc/s10052-023-11249-9">First post-Newtonian N-body problem in Einstein-Cartan theory with the Weyssenhoff fluid: Lagrangian and first integrals</a></h3>
+              <p><b>E. Battista</b>, V. De Falco, and D. Usseglio</p>
+              <p class="journal">European Physical Journal C 83, 112</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2301.08954">arXiv</a><a href="https://doi.org/10.1140/epjc/s10052-023-11249-9">DOI</a></div>
+          </li>
+          <li data-topics="orbits">
+            <time>2023</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1209/0295-5075/acb07e">Analytical coordinate time at first post-Newtonian order</a></h3>
+              <p>V. De Falco, <b>E. Battista</b>, and J. Antoniadis</p>
+              <p class="journal">Europhysics Letters 141, 29002</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2301.02472">arXiv</a><a href="https://doi.org/10.1209/0295-5075/acb07e">DOI</a></div>
+          </li>
+          <li data-topics="waves orbits">
+            <time>2022</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1140/epjc/s10052-022-10746-7">First post-Newtonian N-body problem in Einstein-Cartan theory with the Weyssenhoff fluid: equations of motion</a></h3>
+              <p><b>E. Battista</b> and V. De Falco</p>
+              <p class="journal">European Physical Journal C 82, 782</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2208.09839">arXiv</a><a href="https://doi.org/10.1140/epjc/s10052-022-10746-7">DOI</a></div>
+          </li>
+          <li data-topics="geometry">
+            <time>2022</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.3390/sym14101979">Discontinuous normals in non-Euclidean geometries and two-dimensional gravity</a></h3>
+              <p><b>E. Battista</b> and G. Esposito</p>
+              <p class="journal">Symmetry 14, 1979</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2208.02658">arXiv</a><a href="https://doi.org/10.3390/sym14101979">DOI</a></div>
+          </li>
+          <li data-topics="quantum geometry">
+            <time>2022</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1140/epjc/s10052-022-10874-0">On the propagation across the big bounce in an open quantum FLRW cosmology</a></h3>
+              <p><b>E. Battista</b> and H. Steinacker</p>
+              <p class="journal">European Physical Journal C 82, 909</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2207.01295">arXiv</a><a href="https://doi.org/10.1140/epjc/s10052-022-10874-0">DOI</a></div>
+          </li>
+          <li data-topics="waves">
+            <time>2022</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1140/epjc/s10052-022-10558-9">Gravitational waves at the first post-Newtonian order with the Weyssenhoff fluid in Einstein–Cartan theory</a></h3>
+              <p><b>E. Battista</b> and V. De Falco</p>
+              <p class="journal">European Physical Journal C 82, 628</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2206.12907">arXiv</a><a href="https://doi.org/10.1140/epjc/s10052-022-10558-9">DOI</a></div>
+          </li>
+          <li data-topics="compact geometry">
+            <time>2022</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1140/epjc/s10052-022-11070-w">Geodesic motion in Euclidean Schwarzschild geometry</a></h3>
+              <p><b>E. Battista</b> and G. Esposito</p>
+              <p class="journal">European Physical Journal C 82, 1088</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2202.03763">arXiv</a><a href="https://doi.org/10.1140/epjc/s10052-022-11070-w">DOI</a></div>
+          </li>
+          <li data-topics="waves" data-selected>
+            <time>2021</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.104.084067">First-post-Newtonian generation of gravitational waves in Einstein-Cartan theory</a></h3>
+              <p><b>E. Battista</b> and V. De Falco</p>
+              <p class="journal">Physical Review D 104, 084067</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2109.01384">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.104.084067">DOI</a><a href="https://inspirehep.net/literature/1916230">INSPIRE</a></div>
+          </li>
+          <li data-topics="quantum geometry">
+            <time>2021</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1088/1361-6382/ac1900">Nonsingular bouncing cosmology in general relativity: physical analysis of the spacetime defect</a></h3>
+              <p><b>E. Battista</b></p>
+              <p class="journal">Classical and Quantum Gravity 38, 195007</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2011.09818">arXiv</a><a href="https://doi.org/10.1088/1361-6382/ac1900">DOI</a></div>
+          </li>
+          <li data-topics="geometry">
+            <time>2021</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1142/S0218271821500504">What is a reduced boundary in general relativity?</a></h3>
+              <p><b>E. Battista</b> and G. Esposito</p>
+              <p class="journal">International Journal of Modern Physics D 30, 2150050</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2011.07333">arXiv</a><a href="https://doi.org/10.1142/S0218271821500504">DOI</a></div>
+          </li>
+          <li data-topics="compact">
+            <time>2021</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1140/epjc/s10052-021-08958-4">Reconstructing wormhole solutions in curvature based extended theories of gravity</a></h3>
+              <p>V. De Falco, <b>E. Battista</b>, S. Capozziello, and M. De Laurentis</p>
+              <p class="journal">European Physical Journal C 81, 157</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2102.01123">arXiv</a><a href="https://doi.org/10.1140/epjc/s10052-021-08958-4">DOI</a></div>
+          </li>
+          <li data-topics="compact">
+            <time>2021</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.103.044007">Testing wormhole solutions in extended gravity through the Poynting-Robertson effect</a></h3>
+              <p>V. De Falco, <b>E. Battista</b>, S. Capozziello, and M. De Laurentis</p>
+              <p class="journal">Physical Review D 103, 044007</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2101.04960">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.103.044007">DOI</a></div>
+          </li>
+          <li data-topics="quantum geometry">
+            <time>2021</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.3389/fphy.2020.603190">Einstein, Planck and Vera Rubin: relevant encounters between the Cosmological and the Quantum Worlds</a></h3>
+              <p>QGSKY collaboration</p>
+              <p class="journal">Frontiers in Physics 8, 603190</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2011.09278">arXiv</a><a href="https://doi.org/10.3389/fphy.2020.603190">DOI</a></div>
+          </li>
+          <li data-topics="compact">
+            <time>2020</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.101.104037">General relativistic Poynting-Robertson effect to diagnose wormholes existence: static and spherically symmetric case</a></h3>
+              <p>V. De Falco, <b>E. Battista</b>, S. Capozziello, and M. De Laurentis</p>
+              <p class="journal">Physical Review D 101, 104037</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2004.14849">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.101.104037">DOI</a></div>
+          </li>
+          <li data-topics="quantum orbits">
+            <time>2020</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1142/S0219887820501686">An effective-gravity perspective on the Sun-Jupiter-comet three-body system</a></h3>
+              <p><b>E. Battista</b>, G. Esposito, and A. Tartaglia</p>
+              <p class="journal">International Journal of Geometric Methods in Modern Physics 17, 2050168</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1910.14551">arXiv</a><a href="https://doi.org/10.1142/S0219887820501686">DOI</a></div>
+          </li>
+          <li data-topics="compact orbits">
+            <time>2020</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.101.064040">Poynting-Robertson effect as a dissipative system in general relativity</a></h3>
+              <p>V. De Falco and <b>E. Battista</b></p>
+              <p class="journal">Physical Review D 101, 064040</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/2003.04416">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.101.064040">DOI</a></div>
+          </li>
+          <li data-topics="compact orbits">
+            <time>2019</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.100.104053">Three dimensional general relativistic Poynting-Robertson effect II: Radiation field from a rigidly rotating spherical source</a></h3>
+              <p>P. Bakala, V. De Falco, <b>E. Battista</b>, K. Goluchova, D. Lancova, M. Falanga, and L. Stella</p>
+              <p class="journal">Physical Review D 100, 104053</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1911.00540">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.100.104053">DOI</a></div>
+          </li>
+          <li data-topics="compact orbits">
+            <time>2019</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1209/0295-5075/127/30006">Analytical Rayleigh potential for the general relativistic Poynting-Robertson effect</a></h3>
+              <p>V. De Falco and <b>E. Battista</b></p>
+              <p class="journal">Europhysics Letters 127, 30006</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1907.13354">arXiv</a><a href="https://doi.org/10.1209/0295-5075/127/30006">DOI</a></div>
+          </li>
+          <li data-topics="compact orbits">
+            <time>2019</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.99.023014">Three-dimensional general relativistic Poynting-Robertson effect: Radial radiation field</a></h3>
+              <p>V. De Falco, P. Bakala, <b>E. Battista</b>, D. Lancova, M. Falanga, and L. Stella</p>
+              <p class="journal">Physical Review D 99, 023014</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1901.03380">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.99.023014">DOI</a></div>
+          </li>
+          <li data-topics="orbits">
+            <time>2018</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1142/S0217732318501365">Looking for a new test of general relativity in the solar system</a></h3>
+              <p>A. Tartaglia, G. Esposito, <b>E. Battista</b>, S. Dell’Agnello, and B. Wang</p>
+              <p class="journal">Modern Physics Letters A 33, 1850136</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1801.07236">arXiv</a><a href="https://doi.org/10.1142/S0217732318501365">DOI</a></div>
+          </li>
+          <li data-topics="compact orbits">
+            <time>2018</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.97.084048">Lagrangian formulation of the general relativistic Poynting-Robertson effect</a></h3>
+              <p>V. De Falco, <b>E. Battista</b>, and M. Falanga</p>
+              <p class="journal">Physical Review D 97, 084048</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1804.00519">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.97.084048">DOI</a></div>
+          </li>
+          <li data-topics="waves geometry">
+            <time>2017</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1140/epjp/i2017-11799-6">Spin, torsion and violation of null energy condition in traversable wormholes</a></h3>
+              <p>E. Di Grezia, <b>E. Battista</b>, M. Manfredonia, and G. Miele</p>
+              <p class="journal">The European Physical Journal Plus 132, 537</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1707.01508">arXiv</a><a href="https://doi.org/10.1140/epjp/i2017-11799-6">DOI</a></div>
+          </li>
+          <li data-topics="orbits">
+            <time>2017</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1142/S0217751X17300228">On the foundations of general relativistic celestial mechanics</a></h3>
+              <p><b>E. Battista</b>, G. Esposito, and S. Dell’Agnello</p>
+              <p class="journal">International Journal of Modern Physics A 32, 1730022</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1707.04424">arXiv</a><a href="https://doi.org/10.1142/S0217751X17300228">DOI</a></div>
+          </li>
+          <li data-topics="quantum orbits">
+            <time>2017</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1088/1361-6382/aa7f11">Quantum time delay in the gravitational field of a rotating mass</a></h3>
+              <p><b>E. Battista</b>, A. Tartaglia, G. Esposito, D. Lucchesi, M. Ruggiero, P. Valko, S. Dell’Agnello, L. Di Fiore, J. Simo, and A. Grado</p>
+              <p class="journal">Classical and Quantum Gravity 34, 165008</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1703.08095">arXiv</a><a href="https://doi.org/10.1088/1361-6382/aa7f11">DOI</a></div>
+          </li>
+          <li data-topics="orbits">
+            <time>2017</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1142/S0219887817501171">On solar system dynamics in general relativity</a></h3>
+              <p><b>E. Battista</b>, G. Esposito, L. Di Fiore, S. Dell’Agnello, J. Simo, and A. Grado</p>
+              <p class="journal">International Journal of Geometric Methods in Modern Physics 14, 1750117</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1607.06298">arXiv</a><a href="https://doi.org/10.1142/S0219887817501171">DOI</a></div>
+          </li>
+          <li data-topics="compact geometry">
+            <time>2016</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1142/S021988781650002X">Riemann curvature of a boosted spacetime geometry</a></h3>
+              <p><b>E. Battista</b>, G. Esposito, P. Scudellaro, and F. Tramontano</p>
+              <p class="journal">International Journal of Geometric Methods in Modern Physics 13, 1650002</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1405.0904">arXiv</a><a href="https://doi.org/10.1142/S021988781650002X">DOI</a></div>
+          </li>
+          <li data-topics="quantum orbits">
+            <time>2015</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.92.064045">Earth-Moon Lagrangian points as a testbed for general relativity and effective field theories of gravity</a></h3>
+              <p><b>E. Battista</b>, S. Dell’Agnello, G. Esposito, L. Di Fiore, J. Simo, and A. Grado</p>
+              <p class="journal">Physical Review D 92, 064045</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1507.02902">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.92.064045">DOI</a></div>
+          </li>
+          <li data-topics="quantum orbits">
+            <time>2015</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.91.084041">Quantum effects on Lagrangian points and displaced periodic orbits in the Earth-Moon system</a></h3>
+              <p><b>E. Battista</b>, S. Dell’Agnello, G. Esposito, and J. Simo</p>
+              <p class="journal">Physical Review D 91, 084041</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1501.02723">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.91.084041">DOI</a></div>
+          </li>
+          <li data-topics="geometry">
+            <time>2015</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1142/S0219887815500607">Bicharacteristics and Fourier integral operators in Kasner spacetime</a></h3>
+              <p>G. Esposito, <b>E. Battista</b>, and E. Di Grezia</p>
+              <p class="journal">International Journal of Geometric Methods in Modern Physics 12, 1550060</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1410.3971">arXiv</a><a href="https://doi.org/10.1142/S0219887815500607">DOI</a></div>
+          </li>
+          <li data-topics="quantum orbits">
+            <time>2014</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.90.084010">Full 3-body problem in effective-field-theory models of gravity</a></h3>
+              <p><b>E. Battista</b>, G. Esposito</p>
+              <p class="journal">Physical Review D 90, 084010</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1407.3545">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.90.084010">DOI</a></div>
+          </li>
+          <li data-topics="quantum orbits">
+            <time>2014</time>
+            <div class="record">
+              <h3><a href="https://doi.org/10.1103/PhysRevD.89.084030">Restricted 3-body problem in effective-field-theory models of gravity</a></h3>
+              <p><b>E. Battista</b>, G. Esposito</p>
+              <p class="journal">Physical Review D 89, 084030</p>
+            </div>
+            <div class="links"><a href="https://arxiv.org/abs/1402.2931">arXiv</a><a href="https://doi.org/10.1103/PhysRevD.89.084030">DOI</a></div>
+          </li>
+        </ol>
+        <button id="more" class="more" type="button" hidden>Show more papers</button>
+        <p class="archive-note">Find preprints on <a href="https://arxiv.org/search/?searchtype=author&amp;query=Battista%2C+Emmanuele">arXiv</a> and citation records on <a href="https://inspirehep.net/authors/1317817?ui-citation-summary=true">INSPIRE</a> or <a href="https://scholar.google.com/citations?user=7DfRdr0AAAAJ&amp;hl=en">Google Scholar</a>.</p>
+      </div>
+    </section>
 
-  </div>
-
+    <section class="wrap block" id="Talks" aria-labelledby="talk-heading">
+      <h2 class="section-title" id="talk-heading">Talks &amp; academic life</h2>
+      <div class="life">
+        <div>
+          <h3>Selected talks</h3>
+          <ol class="events">
+            <li><time>2026</time><div>Equivalence principle violations in metric-affine gravity<small>Center for Astrophysics | Harvard &amp; Smithsonian, USA</small></div></li>
+            <li><time>2026</time><div>Families of regular spacetimes and energy conditions<small>Amity University, Lucknow, India · Invited talk</small></div></li>
+            <li><time>2025</time><div>Post-Newtonian generation of gravitational waves in Einstein–Cartan theory<small>BIFROST, Danish Institute for Advanced Study, Odense</small></div></li>
+            <li><time>2024</time><div>Gravitational waves in Einstein–Cartan theory<small>Institute for Basic Science, Daejeon, South Korea · Invited talk</small></div></li>
+            <li><time>2023</time><div>The propagation of fermions on curved backgrounds of matrix models<small>Erwin Schrödinger Institute, Vienna, Austria · Invited talk</small></div></li>
+          </ol>
+        </div>
+        <div class="notes">
+          <h3>Academic background</h3>
+          <p>I earned my PhD at the University of Naples Federico II with a thesis on <a href="https://arxiv.org/abs/1606.04259">extreme regimes in quantum gravity</a>. My research has taken me to Bern, Karlsruhe and Vienna. I now work at the Laboratori Nazionali di Frascati of the Italian National Institute for Nuclear Physics (INFN).</p>
+          <h3>Teaching &amp; service</h3>
+          <p>I have taught cosmology and general relativity at Federico II and lectured on relativity at the Scuola Superiore Meridionale. I supervise students from undergraduate to doctoral level and serve as Executive Editor of the <em>International Journal of Geometric Methods in Modern Physics</em>.</p>
+          <h3>Public outreach</h3>
+          <p>At European Researchers’ Night in Naples, I spoke about how interferometers detect gravitational waves. Our work on black holes has also featured in the Italian media.</p>
+          <div class="press"><a href="https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2024/05/27/i-buchi-neri-sono-senza-tempo-e-impossibile-entrarci-_bd54007f-8e8f-4801-bba8-29075de43c49.html" hreflang="it">ANSA article</a><a href="https://www.rainews.it/tgr/rubriche/leonardo/video/2024/05/TGR-Leonardo-del-28052024-843bac95-7104-4ec5-9d32-915ee33e06dc.html" hreflang="it">Rai TGR Leonardo</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="Contacts">
+    <div class="wrap">
+      <div class="contact">
+        <div><h2>Contact</h2>
+          <a class="email" href="mailto:ebattista@lnf.infn.it"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>ebattista@lnf.infn.it</a>
+          <a class="email" href="mailto:emmanuele.battista@unina.it"><svg class="icon" aria-hidden="true"><use href="#mail"/></svg>emmanuele.battista@unina.it</a>
+        </div>
+        <address>Emmanuele Battista<br>INFN · Laboratori Nazionali di Frascati<br>00044 Frascati, Italy</address>
+        <div class="more-links"><a href="CV_Battista.pdf" download>Download CV (PDF)</a><a href="https://orcid.org/0000-0001-5361-7109" rel="me">ORCID 0000-0001-5361-7109</a></div>
+      </div>
+      <div class="end"><span>© Emmanuele Battista</span><a href="#About">Back to top</a></div>
+    </div>
+  </footer>
 </body>
 </html>
-
